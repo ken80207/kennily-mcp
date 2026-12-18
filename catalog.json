@@ -6,7 +6,10 @@
   "category": "Medical",
   "langs": [
    "en",
-   "zh-Hant"
+   "zh-Hant",
+   "ja",
+   "ko",
+   "zh-Hans"
   ],
   "countries": [
    "us",
