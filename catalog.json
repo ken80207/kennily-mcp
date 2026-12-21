@@ -86,11 +86,13 @@
  {
   "slug": "pricedog",
   "name": "PriceDog",
-  "pitch": "Track UNIQLO and GU Taiwan prices and get notified when the items you follow go on sale.",
+  "pitch": "Track UNIQLO and GU prices in Taiwan, Hong Kong, Japan and Korea, and get notified when the items you follow go on sale.",
   "category": "Shopping",
   "langs": [
    "en",
-   "zh-Hant"
+   "zh-Hant",
+   "ja",
+   "ko"
   ],
   "countries": [
    "jp",
