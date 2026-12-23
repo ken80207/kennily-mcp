@@ -882,6 +882,8 @@
    "el"
   ],
   "countries": [
+   "us",
+   "jp",
    "kr",
    "de",
    "ca",
@@ -913,6 +915,8 @@
    "gr"
   ],
   "app_store": {
+   "us": "https://apps.apple.com/us/app/id6849520620",
+   "jp": "https://apps.apple.com/jp/app/id6849520620",
    "kr": "https://apps.apple.com/kr/app/id6849520620",
    "de": "https://apps.apple.com/de/app/id6849520620",
    "ca": "https://apps.apple.com/ca/app/id6849520620",
